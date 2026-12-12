@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7BLOCK</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #000;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  button {
+    font: 600 18px system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #fff;
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 12px;
+    padding: 16px 36px;
+    cursor: pointer;
+    transition: background .15s, color .15s, transform .1s;
+  }
+  button:hover { background: #fff; color: #000; }
+  button:active { transform: scale(.96); }
+  button:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+</style>
+</head>
+<body>
+  <button id="openBtn" type="button">Open</button>
+  <script>
+    document.getElementById('openBtn').addEventListener('click', function () {
+      var url = 'https://7block.pages.dev';
+      var w = window.open(url, '_blank', 'noopener');
+      if (!w) { window.location.href = url; }
+    });
+  </script>
+</body>
+</html>
